@@ -1,6 +1,4 @@
-(
-echo .venv/
-echo __pycache__/
-echo .pytest_cache/
-echo *.pyc
-) > .gitignore
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
